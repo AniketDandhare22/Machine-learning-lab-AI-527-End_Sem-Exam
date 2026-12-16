@@ -12,7 +12,7 @@ M.Tech Artificial Intelligence, Centre for AI, NIT Jalandhar.
 
 | Notebook | File expected next to the notebook | Source |
 |---|---|---|
-| `easy.ipynb` | `Easy-advertising.csv` | Advertising dataset (see Q1 note) |
+| `easy.ipynb` | `Easy-advertising.csv` | Exam page: https://www.kaggle.com/datasets/tbyrnes/advertising (see Q1 note; supplied file is the ad-click data) |
 | `moderate.ipynb` | `Moderate-heart.csv` | https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset (`heart.csv`) |
 | `hard.ipynb` | `hard-winequality-red.csv` | https://www.kaggle.com/datasets/uciml/red-wine-quality-cortez-et-al-2009 (`winequality-red.csv`) |
 
@@ -107,4 +107,3 @@ jupyter notebook          # open each notebook, Kernel > Restart & Run All
   README.md
   requirements.txt
 ```
-"# Machine-learning-lab-AI-527-End_Sem-Exam" 
